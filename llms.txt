@@ -1,0 +1,17 @@
+# Can you beat a chess AI I trained from scratch?
+
+> A chess AI trained from scratch with frugl, a programming language and compiler for training AI models. It is 31 MB and runs in your browser. Nothing is sent to a server.
+
+It read 13.5 million games and nobody told it the rules. It sees each game as text. It has 15.7 million weights. The games come from the Lichess database with both players rated 1800 or more. The recipe follows chess-lm.
+
+- Against Stockfish 16 at its weakest level it won 62 of 200 games, drew 10 and lost 128 (33.5%).
+- Against random moves it won 47 of 50 games and drew 3.
+- Its own top choice was a legal move in 98.5% of 2,000 positions from games it never saw.
+
+These numbers are without help from the page. The page only allows legal moves and helps it finish games: it plays a checkmate when there is one and avoids stalemate and a third repeat when the AI is ahead.
+
+## Links
+
+- [Play it in your browser](https://ambujone.github.io/frugl-chess/): the game needs JavaScript and WebAssembly
+- [Source code on GitHub](https://github.com/ambujone/frugl-chess): MIT or Apache 2.0
+- [frugl](https://github.com/ambujone/frugl): the language and compiler used to train it
