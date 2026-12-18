@@ -26,4 +26,4 @@ Then open http://127.0.0.1:8000.
 
 ## License
 
-The code is under MIT or Apache 2.0, the same as frugl.
+The code is under the [MIT license](LICENSE), the same as frugl.
