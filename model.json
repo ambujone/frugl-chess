@@ -1,0 +1,39 @@
+{
+ "version": 5,
+ "of": 5,
+ "games": 13559787,
+ "note": "",
+ "params": 15735168,
+ "bytes": 31470336,
+ "ratings": [
+  1900,
+  1900
+ ],
+ "lengths": [
+  32,
+  64,
+  128,
+  256
+ ],
+ "tag": "089fa1abbe19",
+ "result": {
+  "stockfish": [
+   62,
+   10,
+   128
+  ],
+  "stockfish_help": 0.3275,
+  "random": [
+   47,
+   3,
+   0
+  ],
+  "random_help": [
+   50,
+   0,
+   0
+  ],
+  "legal": 0.985,
+  "positions": 2000
+ }
+}
