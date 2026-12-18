@@ -13,5 +13,5 @@ These numbers are without help from the page. The page only allows legal moves a
 ## Links
 
 - [Play it in your browser](https://ambujone.github.io/frugl-chess/): the game needs JavaScript and WebAssembly
-- [Source code on GitHub](https://github.com/ambujone/frugl-chess): MIT or Apache 2.0
+- [Source code on GitHub](https://github.com/ambujone/frugl-chess): MIT license
 - [frugl](https://github.com/ambujone/frugl): the language and compiler used to train it
