@@ -28,4 +28,6 @@ Then open http://127.0.0.1:8000.
 
 The code is under the [MIT license](LICENSE), the same as frugl.
 
+`fwd.wasm` also has small parts of Zig, musl and wasi-libc. Their licenses are in [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
+
 The weights in `model.bin` started as random numbers. They learned only from games in the Lichess database, which Lichess gives away under [CC0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain). So the training data sets no conditions on the use of the weights.
