@@ -1,8 +1,8 @@
-# Can you beat a chess AI I trained from scratch?
+# Can you beat a 31 MB chess AI?
 
 **[Play it in your browser](https://ambujone.github.io/frugl-chess/)**
 
-I built my own programming language and compiler, [frugl](https://github.com/ambujone/frugl), and used it to train this chess AI from scratch. It is 31 MB and runs in your browser. Nothing is sent to a server.
+It runs in your browser and nothing is sent to a server. It is made with [frugl](https://github.com/ambujone/frugl), a programming language and compiler for AI models.
 
 It read 13.5 million games and nobody told it the rules. It sees each game as text.
 
