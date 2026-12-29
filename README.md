@@ -26,7 +26,7 @@ Then open http://127.0.0.1:8000.
 
 ## License
 
-The code is under the [MIT license](LICENSE), the same as frugl.
+The code and the weights in `model.bin` are under the [MIT license](LICENSE), the same as frugl.
 
 `fwd.wasm` also has small parts of Zig, musl and wasi-libc. Their licenses are in [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
 
