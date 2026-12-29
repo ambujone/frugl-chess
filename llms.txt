@@ -1,4 +1,4 @@
-# Can you beat a chess AI I trained from scratch?
+# Can you beat a 31 MB chess AI?
 
 > A chess AI trained from scratch with frugl, a programming language and compiler for training AI models. It is 31 MB and runs in your browser. Nothing is sent to a server.
 
